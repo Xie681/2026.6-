@@ -1,0 +1,5 @@
+*.o
+qtest
+handin.tar
+*.bak
+__pycache__/
